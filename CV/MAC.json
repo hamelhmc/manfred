@@ -468,6 +468,15 @@
       {
         "studyType": "certification",
         "degreeAchieved": false,
+        "name": "Desarrollo de la inteligencia emocional en las organizaciones",
+        "startDate": "2024-04-01",
+        "institution": {
+          "name": "Clúster TIC Galicia"
+        }
+      },
+      {
+        "studyType": "certification",
+        "degreeAchieved": false,
         "name": "Docker a fondo e Introducción a Kubernetes: aplicaciones basadas en contenedores",
         "startDate": "2023-06-01",
         "institution": {
