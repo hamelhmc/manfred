@@ -8,8 +8,8 @@
     "profile": {
       "name": "Hamilton",
       "surnames": "Mercado Cuellar",
-      "title": "Frontend Developer | Angular, VueJS, TypeScript, Node.js | Web Applications Development | UX/UI",
-      "description": "Desarrollador Frontend con 4+ años de experiencia en e-commerce y banca, trabajando en arquitecturas SSR y entornos de alta concurrencia. Referente técnico dentro de proyecto, con participación activa en decisiones de arquitectura, análisis técnico y soporte a producción. Enfoque en escalabilidad, mantenibilidad y calidad de software, orientado a producto y negocio.\n",
+      "title": "Senior Frontend Engineer | Vue.js 3 · Nuxt · TypeScript · Node.js · SSR | Arquitectura frontend, rendimiento web y calidad de software | eCommerce de alto tráfico",
+      "description": "Llevo más de cinco años desarrollando aplicaciones web para comercio electrónico de alto tráfico y banca. Actualmente trabajo en las fichas y los listados de productos de una plataforma de eCommerce con Vue.js 3, TypeScript y un framework propio de renderizado en servidor sobre Node.js.\n\nComo referente técnico, ayudo a otros desarrolladores a resolver bloqueos y participo en decisiones de arquitectura que afectan a varios equipos. Me interesa entender cómo se comporta una página en producción, desde el renderizado inicial hasta la interacción del usuario. Para ello analizo el rendimiento, reviso los Core Web Vitals y participo en guardias de segundo nivel.\n\nTambién me interesa cómo mejorar el día a día de los equipos de ingeniería. Creé el entorno inicial de programación asistida por IA del proyecto y colaboré en herramientas internas y una guía de buenas prácticas.",
       "avatar": {
         "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/29/fb69454f-3b98-4fb6-86d1-6e820b5553ee_1797329304347.png",
         "alt": "1797329304347.png"
