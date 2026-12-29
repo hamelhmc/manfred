@@ -466,14 +466,26 @@
         "finishDate": "2021-03-31"
       },
       {
+        "studyType": "certification",
+        "degreeAchieved": false,
+        "name": "Docker a fondo e Introducción a Kubernetes: aplicaciones basadas en contenedores",
+        "startDate": "2023-06-01",
+        "institution": {
+          "name": "campusMVP",
+          "description": "Certificado 2023/000551 de campusMVP.",
+          "URL": "https://www.campusmvp.es/certificados/hamilton-mercado-cuellar/4823"
+        }
+      },
+      {
         "studyType": "officialDegree",
         "degreeAchieved": true,
-        "name": "FP DUAL Desarrollo de aplicaciones web",
-        "startDate": "2018-01-01",
+        "name": "FP Dual de Grado Superior en Desarrollo de Aplicaciones Web (DAW)",
+        "startDate": "2018-09-01",
         "institution": {
-          "name": "IES Fernando Wirtz Suárez"
+          "name": "IES Fernando Wirtz Suárez",
+          "description": "Formación dual con prácticas en Indra. Desarrollo con Java, JavaScript, Angular y API REST con C# y .NET. Bases de datos SQL Server y MongoDB. Trabajo en equipo con Scrum."
         },
-        "finishDate": "2020-01-01"
+        "finishDate": "2020-09-01"
       }
     ],
     "softSkills": [
