@@ -68,11 +68,11 @@
         },
         "roles": [
           {
-            "name": "Frontend Web Developer",
+            "name": "Frontend Developer (Vue.js, SSR, Node.js)",
             "startDate": "2024-03-01",
             "challenges": [
               {
-                "description": "- Desarrollo y mantenimiento de la navegación principal del e-commerce, en un entorno de alta criticidad y tráfico.\n- Trabajo sobre framework SSR propio basado en Vue, con Node.js como capa de servidor.\n- Participación activa en tareas de CORE y arquitectura, colaborando en decisiones técnicas transversales al producto.\n- Realización de guardias de Producción (Nivel 2), analizando y resolviendo incidencias críticas en entornos productivos.\n- Aportación de análisis técnico en Historias de Usuario, identificando riesgos, dependencias y propuestas de solución.\n- Referente técnico del equipo, asegurando calidad de código, coherencia técnica y buenas prácticas.\n- Elaboración y mantenimiento de documentación técnica.\n- Participación como entrevistador técnico en fases finales de procesos de selección.\n- Implementación de testing con Jest y Vue Testing Library"
+                "description": "Desarrollo funcionalidades para las fichas de producto (PDP) y los listados (PLP) con Vue.js 3, TypeScript y SSR sobre Node.js. En el equipo de plataforma participo en decisiones de arquitectura frontend y en la evolución del núcleo de la aplicación.\n\nAnalizo riesgos y dependencias, reviso pull requests y acompaño a otros desarrolladores. Investigo problemas de rendimiento mediante profiling y Core Web Vitals. Mantengo las pruebas automatizadas y resuelvo incidencias en producción durante guardias L2.\n\nCreé el entorno inicial de IA del proyecto y colaboré en herramientas internas y buenas prácticas de programación asistida por IA. También realizo entrevistas técnicas en las fases finales de selección.\n\nVue.js 3 · TypeScript · Node.js · SSR · Pinia · Vuex · Vite · Jest · Vue Testing Library · REST · Docker · CI/CD"
               }
             ],
             "competences": [
