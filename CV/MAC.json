@@ -110,12 +110,12 @@
         },
         "roles": [
           {
-            "name": "Frontend Web Developer | Angular",
+            "name": "Frontend Developer (Angular, TypeScript, RxJS)",
             "startDate": "2022-09-01",
             "finishDate": "2024-03-31",
             "challenges": [
               {
-                "description": "- Desarrollo de bibliotecas/librerias Angular para proyectos bancarios.\n- Gestión de CI/CD con GitLab y aplicación de pruebas con Jasmine y Karma.\n- Automatización de procesos y consumo de APIs RESTful.\n- Automatización de procesos de desarrollo mediante scripts en JavaScript, mejorando la productividad del equipo.\n\n📌 Tecnologías Utilizadas:\n- Angular\n- TypeScript\n- GitLab CI/CD\n- HTML\n- CSS / SCSS\n- Jasmine\n- Visual Studio Code"
+                "description": "Desarrollé bibliotecas de componentes, servicios y lógica de negocio que compartían varias aplicaciones bancarias. Integré API REST y servicios de terceros con RxJS. Escribí pruebas con Jasmine y Karma, configuré ESLint, automaticé tareas con JavaScript y gestioné los procesos de integración y entrega continuas en GitLab.\n\nAngular · TypeScript · RxJS · JavaScript · Jasmine · Karma · ESLint · GitLab CI/CD"
               }
             ],
             "competences": [
